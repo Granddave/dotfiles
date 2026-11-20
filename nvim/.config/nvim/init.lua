@@ -45,6 +45,7 @@ local langs = {
   "markdown",
   "markdown_inline",
   "ninja",
+  "nix",
   "python",
   "rust",
   "sql",
