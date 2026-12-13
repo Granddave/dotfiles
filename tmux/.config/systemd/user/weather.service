@@ -1,9 +1,0 @@
-[Unit]
-Description=Fetch weather stats
-
-[Service]
-Type=oneshot
-ExecStart=%h/bin/weather.sh
-
-[Install]
-WantedBy=default.target

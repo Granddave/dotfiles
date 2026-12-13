@@ -11,4 +11,4 @@
     else
         echo "$response"
     fi
-} | tee "$HOME/.cache/weather"
+} | tee "$XDG_RUNTIME_DIR/weather-status/weather.txt"
