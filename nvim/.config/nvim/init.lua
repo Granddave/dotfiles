@@ -31,6 +31,21 @@ require("custom.mappings")
 require("custom.general")
 require("custom.utils")
 
+vim.api.nvim_create_autocmd("User", {
+  pattern = "TSUpdate",
+  callback = function()
+    ---@diagnostic disable-next-line: missing-fields
+    require("nvim-treesitter.parsers").nftables = {
+      install_info = {
+        url = "https://github.com/acd407/tree-sitter-nftables",
+        revision = "32afd3418f9380f8c84b2d7f4ab8e68431bde5ee",
+        generate = true,
+        generate_from_json = false,
+        queries = "queries",
+      },
+    }
+  end,
+})
 local langs = {
   "bash",
   "c",
@@ -44,6 +59,7 @@ local langs = {
   "make",
   "markdown",
   "markdown_inline",
+  "nftables",
   "ninja",
   "nix",
   "python",
